@@ -1,0 +1,17 @@
+package com.smartdocs.socr.dto;
+
+import java.util.List;
+
+import lombok.Data;
+@Data
+public class RemittanceAddress {
+	
+	private String type;
+	private String content;
+	private String valueString;
+	private List<BoundingRegionBox> boundingRegions;
+	private double confidence;
+	private List<Span> spans;
+	private ValueAddress valueAddress;
+
+}
